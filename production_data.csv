@@ -1,0 +1,9 @@
+
+Machine,Production_Line,Downtime_Min,Defect_Rate,Maintenance_Due_Days,Production_Units,Issue
+Machine A,Line 1,10,1.2,20,950,Normal operation
+Machine B,Line 1,75,5.8,2,650,Frequent machine stoppages
+Machine C,Line 2,45,3.5,5,780,Quality variation detected
+Machine D,Line 2,5,0.8,30,1000,Normal operation
+Machine E,Line 3,110,8.5,1,450,Motor overheating and vibration
+Machine F,Line 3,30,2.0,12,850,Minor operational delay
+Machine G,Line 4,90,6.5,3,550,Repeated production interruption
